@@ -33,22 +33,34 @@ Built as a university C++ assignment, with a focus on object-oriented design.
 `Paddle` and `Ball` inherit from `GameObject`, and `GameState` stores them
 polymorphically and calls `update()` / `draw()` on each.
 
-## Building (Windows, Visual Studio 2022)
+## How to Run the Game
 
-The project uses the v143 toolset and the **x64** configurations.
+### Requirements
+- Windows
+- Visual Studio 2022
+- Desktop development with C++ workload
+- SGG (Simple Game Graphics) library
 
-1. Install Visual Studio 2022 with the *Desktop development with C++* workload.
-2. Get the SGG library (headers and compiled libs) and place it next to the
-   solution, as the project expects:
-   - headers in `include/sgg/` (`graphics.h`, `scancodes.h`)
-   - libraries in `lib/` (`sggd.lib` for Debug, `sgg.lib` for Release)
-3. Put the game assets in `bin/assets/`:
-   - `pongpong.png`, `paddle_left.png`, `paddle_right.png`, `arial.ttf`
-   - `audio/pong.wav`, `audio/win.wav`
-4. Open `Pong.vcxproj`, select **x64** and press **F5**.
-   The debugger working directory is `bin/`, so the assets are found.
+### Setup
 
-> The SGG library is a third-party library and is not included in this repository.
+Before running the game, make sure the SGG library is available next to the Visual Studio solution.
+
+The project expects the following files:
+- `include/sgg/graphics.h`
+- `include/sgg/scancodes.h`
+- `lib/sggd.lib` (Debug)
+- `lib/sgg.lib` (Release)
+
+### Run
+
+1. Open `Pong.sln` in Visual Studio 2022.
+2. Select the `x64` platform.
+3. Choose Debug or Release.
+4. Press `F5` to build and run the game.
+
+The debugger uses `bin/` as its working directory, so the game can load its assets correctly.
+
+**Note:** The SGG library is not included in this repository. You need to obtain it separately.
 
 ## License
 
