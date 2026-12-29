@@ -10,28 +10,6 @@ Built as a university C++ assignment, with a focus on object-oriented design.
 - Sound effects on paddle hits and scoring
 - Textured paddles and background
 
-## Controls
-
-| Action | Key |
-| --- | --- |
-| Player 1 move up / down | `W` / `S` |
-| Player 2 move up / down | `Up` / `Down` arrows |
-| Pause / resume | `P` |
-| Menu: new game / exit | `1` / `2` |
-| Pause menu: continue / main menu / exit | `C` / `M` / `E` |
-
-## Project structure
-
-| File | Responsibility |
-| --- | --- |
-| `main.cpp` | Window setup, input handling, update/draw callbacks |
-| `GameObject.h/.cpp` | Abstract base class (`update`, `draw`, active flag, unique id) |
-| `Paddle.h/.cpp` | Player paddle: movement, clamping to the screen, drawing |
-| `ball.h/.cpp` | Ball movement, wall/paddle collisions, scoring triggers |
-| `GameState.h/.cpp` | Owns all game objects, score, menu and pause state |
-
-`Paddle` and `Ball` inherit from `GameObject`, and `GameState` stores them
-polymorphically and calls `update()` / `draw()` on each.
 
 ## How to Run the Game
 
