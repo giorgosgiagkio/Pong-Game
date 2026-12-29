@@ -62,6 +62,4 @@ The debugger uses `bin/` as its working directory, so the game can load its asse
 
 **Note:** The SGG library is not included in this repository. You need to obtain it separately.
 
-## License
 
-Add a license of your choice (e.g. MIT) in a `LICENSE` file.
